@@ -1,217 +1,340 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vedanta Saha</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Vedanta Saha — Electronics & Communication Engineering student exploring software development, AI and machine learning.">
+  <meta property="og:title" content="Vedanta Saha — Developer Portfolio">
+  <meta property="og:description" content="Building at the intersection of software, data and intelligent systems.">
+  <meta property="og:type" content="website">
+  <title>Vedanta Saha — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{const t=localStorage.getItem('vs-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 </head>
 <body>
-    <div class="container">
-        <video class="back-vid" autoplay loop muted plays-inline src="videos/galaxy.mp4"></video>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
 
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Vedanta Saha, home">
+      <span class="brand-mark">VS<span>.</span></span>
+      <span class="brand-label">VEDANTA SAHA</span>
+    </a>
 
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
 
-        <header data-aos="fade-down" data-aos-duration="2000">
-            <div class="left">
-                <img src="images/miladicode.png" alt="logo">
-                <h2><span style="color: #72a1dea2;">Vedanta</span>Saha</h2>
-            </div>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-            </ul>
-
-            <div class="box-icons">
-                <p><i class='bx bxl-youtube'></i></p>
-                <p><i class='bx bxl-github'></i></p>
-                <p><i class='bx bxl-linkedin-square'></i></p>
-            </div>
-
-            <div class="menu-icon">
-                <i class='bx bx-menu'></i>
-            </div>            
-        </header>
-        <div class="sidebar">
-            <div class="close-icon">
-                <i class='bx bx-x'></i>
-            </div>
-            
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Skills</a></li>
-                <li><a href="#">Projects</a></li>
-            </ul>
-
-            <div class="social-sidebar">
-                <a><i class='bx bxl-youtube'></i></a>
-                <a><i class='bx bxl-github'></i></a>
-                <a><i class='bx bxl-linkedin-square'></i></a>
-            </div>
-        </div>
-
-        <div class="blackhole-box" data-aos="fade-down" data-aos-duration="2000">
-            <video autoplay loop muted plays-inline src="videos/blackhole.mp4"></video>
-        </div>
-
-        <section class="hero ">
-            <div class="hero-info autoBlur" data-aos="fade-right" data-aos-duration="1000">
-                <div class="hero-info-title" >
-                    <i class='bx bxl-sketch'></i>
-                    A Premium Portfolio
-                </div>
-
-                <h1 data-aos="fade-right" data-aos-duration="3000"> <span class="gradient">Hello,</span>   I am <br><span class="gradient">Vedanta Saha</span></h1>
-
-                <p>I’m passionate about tech and love turning challenges into simple, effective solutions. From building projects to solving real-world problems, I focus on creating impactful and practical results.</p>
-
-                <button><i class='bx bx-send' ></i> Contact Me</button>
-            </div>
-            
-            <!-- <div class="skills-video-box " >
-                <img src="images/p2.jpg" alt="Skill" style="width:120px; height:120px; border-radius:50%; border:6px solid transparent; background-image: linear-gradient(135deg, #8e2de2, #4a00e0); background-origin: border-box; background-clip: border-box, padding-box; box-shadow: 0 0 0 6px #fff inset;">
-            </div> -->
-        
-            <div class="scroll-down"></div>
-        </section>
-
-        <seaction id="about" class="info-section">
-            <h1 class="section-title autoDisplay">Hello,There👋</h1>
-            <div class="info-cards">
-                <div class="card ">
-                    <h1>Hi there, I'm Vedanta</h1>
-                    <p>Specializing in web development and artificial intelligence, with a focus on building scalable, intelligent, and impactful digital solutions.</p>
-                
-                    <img src="images/p1.jpg" alt="" style="width:80px; height: 80px; border-radius:12px;margin-top: 16px;">
-                </div>
-
-                <div class="card">
-                    <h1>Schooling from</h1>
-                    <p>B. D. Memorial International (10th - 95%) <br>DPS Ruby Park (12th - 91%)</p>
-                
-                    <img src="images/grid2.png" alt="">
-                </div>
-
-                <div class="card">
-                    <h1>Lets connect </h1>
-                    <br>
-                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious vision.</p>
-                
-                    <video src="videos/glob.mp4" autoplay loop muted plays-inline></video>
-
-                    <button><i class='bx bx-send'></i> Contact Me</button>
-                </div>
-
-                <div class="card">
-                    <h1>Indian Institute of Engineering Science and Technology, Shibpur</h1>
-                    <p>B.Tech in Electronics and Telecommunication Engineering</p>
-                
-                    <img src="images/grid4.png" alt="">
-                </div>
-            </div>
-        </seaction>
-
-        <section id="projects" class="my-project">
-            <h1 class="section-title autoDisplay">My Projects 👨‍💻</h1>
-            <div class="project-card">
-                <div class="project-vidbox autoBlur" >
-                    <video loop id="projectVideo3" src="videos/mentl.mp4"></video>
-                    <div class="hover-sign"></div>
-                </div>
-                <div class="project-info fadein-left">
-                    <h1> <span class="gradient">MentL</span> - Health Tracking Web Application</h1>
-                    <p>MentL is a Flask-based web application designed to help users track and manage their health metrics, such as sleep, physical activity, and calorie intake. The application includes features like user authentication, data logging, score calculation, and a dashboard to visualize health metrics.</p>
-                    <button><i class='bx bx-link-external' ></i> Website</button>
-            </div>
-            </div>
-            
-
-            <div class="project-card">
-                <div class="project-vidbox autoBlur">
-                    <video loop id="projectVideo3" src="videos/shush.mp4"></video>
-                </div>
-                <div class="project-info fadein-left">
-                    <h1> Shush: <span class="gradient">Chat Room Application</span> Website </h1>
-                    <p>Shush is a simple chat room application built with Flask, Firebase, and Bootstrap. Users can create or join a chat room, send messages, and communicate with others. Shush uses Firebase Firestore to store chat records and manage rooms.</p>
-                    <button><i class='bx bx-link-external' ></i> Website</button>
-                </div>
-            </div>
-
-            <!-- <div class="project-card">
-                <div class="project-vidbox autoBlur">
-                    <video loop id="projectVideo3" src="videos/project3.mp4"></video>
-                </div>
-                
-                <div class="project-info fadein-left">
-                    <h1>Movie <span class="gradient">Landing</span>  Page</h1>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores numquam saepe itaque sapiente odit neque necessitatibus explicabo hic laudantium ipsam nesciunt ducimus, cumque ratione esse.</p>
-                    <button><i class='bx bx-link-external' ></i> Website</button>
-                </div>
-            </div> -->
-        </section>
-
-        
-        <section id="skills" class="skills-section">
-            <h1 class="section-title autoDisplay">
-                My Skills 💪
-            </h1>
-            <div class="skills-box autoDisplay">
-                <img class="skills-image" src="images/digital brain (2).png" alt="">
-                <div class="Designer">
-                    <h1 class="gradient">Designer <i class='bx bx-laptop'></i></h1>
-                    <p>I have expertise in HTML, CSS, JavaScript, and design tools like Figma and Adobe XD. My strength lies in blending aesthetics with functionality to create seamless user experiences.</p>    
-                </div>
-                
-                <div class="coder">
-                    <h1 class="gradient">Coder <i class='bx bx-code-block' ></i></h1>
-                    <p>I’m skilled in HTML, CSS, JavaScript, and frameworks like React and Node.js. I also have experience with database management using MongoDB and MySQL.</p>
-                </div>
-
-                <div class="slider" reverse="true" style="
-                --width: 100px;
-                --height: 100px;
-                --quantity: 9;
-                ">
-                    <div class="list">
-                        <div class="item" style="--position: 1"><img src="images/1.png" alt=""></div>
-                        <div class="item" style="--position: 2"><img src="images/2.png" alt=""></div>
-                        <div class="item" style="--position: 3"><img src="images/3.webp" alt=""></div>
-                        <div class="item" style="--position: 4"><img src="images/14.png" alt=""></div>
-                        <div class="item" style="--position: 5"><img src="images/5.png" alt=""></div>
-                        <div class="item" style="--position: 6"><img src="images/6.png" alt=""></div>
-                        <div class="item" style="--position: 7"><img src="images/7.png" alt=""></div>
-                        <div class="item" style="--position: 8"><img src="images/8.png" alt=""></div>
-                        <div class="item" style="--position: 9"><img src="images/9.png" alt=""></div>
-                        <div class="item" style="--position: 9"><img src="images/13.png" alt=""></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-          <div style="height: 100px;"></div> 
-
-        <section class="footer">
-            <h2 style="font-size: 1.3rem; font-weight: 500; color: #72a1de; margin-bottom: 12px; text-align: center;">
-                © 2025 Vedanta Saha. All Rights Reserved.
-            </h2>
-            <div class="box-icons">
-                <p><i class='bx bxl-youtube'></i></p>
-                <p><i class='bx bxl-github'></i></p>
-                <p><i class='bx bxl-linkedin-square'></i></p>
-            </div>
-        </section>
-
-        
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch theme" title="Toggle light/dark theme">
+        <span class="theme-icon" aria-hidden="true">☼</span>
+      </button>
+      <a class="button button-small button-outline"
+        href="https://drive.google.com/file/d/1QSiQOLIzk-e6oen0V7xa8L5gFWqhcOM3/view"
+        target="_blank"
+        rel="noopener noreferrer"
+        download>
+        Resume <span aria-hidden="true">↗</span>
+      </a>
     </div>
-    <script src="app.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script >
-      AOS.init();
-    </script>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         HERO SECTION
+         Change the hero background in script.js:
+         HERO_BACKGROUND.type = "image" | "video" | "none"
+         Update the image/video path there. Keep media in assets/.
+         ===================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-media" id="heroMedia" aria-hidden="true">
+        <img class="hero-image" id="heroImage" alt="">
+        <video class="hero-video" id="heroVideo" muted loop playsinline preload="metadata"></video>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+
+      <div class="hero-inner page-width">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow reveal">
+            <span class="status-dot"></span>
+            ECE UNDERGRADUATE <span class="eyebrow-divider">/</span> DEVELOPER
+          </div>
+          <h1 class="hero-title reveal">
+            Vedanta<br>
+            <span class="hero-title-line">Saha<span class="accent-dot">.</span></span>
+          </h1>
+          <p class="hero-typing reveal"><span class="typing-prefix">I'M INTO</span> <span id="typingText">building AI solutions</span><span class="typing-cursor" aria-hidden="true"></span></p>
+          <div class="hero-bottom reveal">
+            <p class="hero-description">Building at the intersection of <span>software</span>, <span>data</span> and <span>intelligent systems.</span></p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+              <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side-note reveal">
+          <span class="side-note-line"></span>
+          <span>CURIOUS BY DEFAULT.</span>
+          <span>BUILT TO KEEP LEARNING.</span>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+          <span class="scroll-cue-line"></span>
+          <span>SCROLL TO EXPLORE</span>
+        </a>
+        <div class="hero-index" aria-hidden="true">01 <span>/</span> 09</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>01</span> / A LITTLE ABOUT ME</p>
+          <span class="section-aside">THE PERSON BEHIND THE CODE</span>
+        </div>
+        <div class="about-layout">
+          <h2 class="display-heading reveal">Curiosity first.<br><span class="muted-heading">Then, build.</span></h2>
+          <div class="about-copy reveal">
+            <p class="lead-copy">I'm Vedanta, an Electronics & Communication Engineering undergraduate at IIEST Shibpur with a growing focus on software development and AI/ML.</p>
+            <p>I enjoy exploring how things work, turning ideas into practical projects, and learning by building. My interests span machine learning, deep learning and web development — with a particular curiosity for intelligent systems and the engineering behind them.</p>
+            <div class="about-facts">
+              <div><span class="fact-value">2024—28</span><span class="fact-label">B.TECH JOURNEY</span></div>
+              <div><span class="fact-value">AI / ML</span><span class="fact-label">AREA OF INTEREST</span></div>
+              <div><span class="fact-value">IIEST</span><span class="fact-label">SHIBPUR, INDIA</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>02</span> / MY TOOLKIT</p>
+          <span class="section-aside">TOOLS I LIKE TO BUILD WITH</span>
+        </div>
+        <div class="skills-intro reveal">
+          <h2 class="display-heading">A toolkit in<br><span class="muted-heading">constant progress.</span></h2>
+          <p class="section-description">A mix of programming, machine learning and development tools I've worked with across coursework and projects.</p>
+        </div>
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-group reveal">
+            <div class="skill-group-top"><span class="skill-number">01</span><span class="skill-symbol">⌘</span></div>
+            <h3>Languages</h3>
+            <div class="skill-tags"><span>Python</span><span>C++</span><span>JavaScript</span><span>C</span></div>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-group-top"><span class="skill-number">02</span><span class="skill-symbol">◈</span></div>
+            <h3>AI / Machine Learning</h3>
+            <div class="skill-tags"><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span><span>Scikit-learn</span><span>XGBoost</span><span>NumPy</span><span>Pandas</span><span>CNNs</span><span>NLP</span><span>Deep Learning</span><span>Neural Networks</span></div>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-group-top"><span class="skill-number">03</span><span class="skill-symbol">⌘</span></div>
+            <h3>Web / Development</h3>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>React</span><span>Flask</span><span>SQL</span><span>Firebase</span></div>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-group-top"><span class="skill-number">04</span><span class="skill-symbol">↗</span></div>
+            <h3>Tools & Fundamentals</h3>
+            <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Data Structures & Algorithms</span><span>Machine Learning</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>03</span> / SELECTED WORK</p>
+          <span class="section-aside">IDEAS TURNED INTO PROJECTS</span>
+        </div>
+        <div class="projects-heading reveal">
+          <h2 class="display-heading">Things I've<br><span class="muted-heading">put together.</span></h2>
+          <p class="section-description">A selection of projects across web development, machine learning and experimentation.</p>
+        </div>
+
+        <div class="project-list" id="projectList">
+          <article class="project-card reveal">
+            <div class="project-card-top"><span class="project-number">01 / PROJECT</span><span class="project-date">JAN 2025</span></div>
+            <div class="project-card-icon" aria-hidden="true">✳</div>
+            <div class="project-meta"><span class="project-award">✳ BEST DESIGNED WEBSITE</span></div>
+            <h3>MentL</h3>
+            <p>Built the frontend for a Flask-based health-tracking application featuring authentication, health-data logging, scoring, dashboards, journaling and mental-health resources. Contributed to UI/UX and frontend implementation.</p>
+            <div class="project-tags"><span>Flask</span><span>HTML / CSS</span><span>JavaScript</span><span>Firebase</span></div>
+            <div class="project-card-bottom">
+              <span class="project-recognition">Instruo Hackathon · IIEST Shibpur</span>
+              <a class="project-link" href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer" aria-label="Visit Vedanta's GitHub for MentL">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top"><span class="project-number">02 / PROJECT</span><span class="project-date">MAR 2025</span></div>
+            <div class="project-card-icon" aria-hidden="true">⌁</div>
+            <div class="project-meta"><span class="project-award">✳ 1ST PLACE · ~200 TEAMS</span></div>
+            <h3>BrainDead</h3>
+            <p>Analyzed IPL data from 2008–2024 and evaluated XGBoost, Random Forest, Decision Trees, MLP, Markov Chains and Monte Carlo simulation. Contributed to the final solution, documentation and presentation.</p>
+            <div class="project-tags"><span>Python</span><span>TensorFlow</span><span>Scikit-learn</span><span>XGBoost</span></div>
+            <div class="project-card-bottom">
+              <span class="project-recognition">Revelation 2025 · IIEST Shibpur</span>
+              <a class="project-link" href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer" aria-label="Visit Vedanta's GitHub for BrainDead">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top"><span class="project-number">03 / PROJECT</span><span class="project-date">GITHUB PROJECT</span></div>
+            <div class="project-card-icon" aria-hidden="true">◈</div>
+            <div class="project-meta"><span class="project-type">AI APPLICATION</span></div>
+            <h3>AI Buddy</h3>
+            <p>A lightweight AI-assistant project exploring AI-powered application workflows and API integration.</p>
+            <div class="project-tags"><span>TypeScript</span></div>
+            <div class="project-card-bottom">
+              <span class="project-recognition">Exploration & API integration</span>
+              <a class="project-link" href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer" aria-label="Visit Vedanta's GitHub for AI Buddy">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top"><span class="project-number">04 / PROJECT</span><span class="project-date">GITHUB PROJECT</span></div>
+            <div class="project-card-icon" aria-hidden="true">⌘</div>
+            <div class="project-meta"><span class="project-type">WEB EXPERIMENT</span></div>
+            <h3>Wallnut Grinder</h3>
+            <p>A small JavaScript quiz-app project built as part of hands-on web-development experimentation.</p>
+            <div class="project-tags"><span>JavaScript</span></div>
+            <div class="project-card-bottom">
+              <span class="project-recognition">Hands-on web development</span>
+              <a class="project-link" href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer" aria-label="Visit Vedanta's GitHub for Wallnut Grinder">↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="all-work-link reveal"><span>MORE EXPERIMENTS & CODE</span><a href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer">Explore GitHub <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <!-- JOURNEY: EDUCATION + ACHIEVEMENTS -->
+    <section class="section journey-section" id="journey">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>04</span> / THE JOURNEY SO FAR</p>
+          <span class="section-aside">LEARNING, BUILDING, REPEATING</span>
+        </div>
+        <div class="journey-grid">
+          <div class="journey-column reveal">
+            <h2 class="column-title">Education<span class="accent-dot">.</span></h2>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-date">2024 — 2028</span>
+                <span class="timeline-dot"></span>
+                <div><h3>IIEST Shibpur</h3><p>B.Tech · Electronics & Communication Engineering</p><span class="timeline-place">Shibpur, West Bengal</span></div>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-date">2024</span>
+                <span class="timeline-dot"></span>
+                <div><h3>Delhi Public School Ruby Park</h3><p>CBSE Class XII · Board Examination</p><span class="timeline-result">91%</span></div>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-date">2022</span>
+                <span class="timeline-dot"></span>
+                <div><h3>B. D. Memorial International</h3><p>CBSE Class X · Board Examination</p><span class="timeline-result">93%</span></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="journey-column achievements-column reveal">
+            <h2 class="column-title">Highlights<span class="accent-dot">.</span></h2>
+            <article class="highlight-card">
+              <span class="highlight-icon">↗</span>
+              <div><span class="highlight-type">1ST PLACE · REVELATION 2025</span><h3>BrainDead</h3><p>Won among approximately 200 participating teams at IIEST Shibpur.</p></div>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-icon">✳</span>
+              <div><span class="highlight-type">INSTRUO HACKATHON</span><h3>Best Designed Website</h3><p>Recognized for MentL's UI/UX design and frontend implementation at IIEST Shibpur.</p></div>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-icon">⌘</span>
+              <div><span class="highlight-type">LEADERSHIP</span><h3>Core Member · CodeIIEST</h3><p>Part of the coding club at IIEST Shibpur.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section certifications-section" id="certifications">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>05</span> / CONTINUOUS LEARNING</p>
+          <span class="section-aside">CERTIFICATIONS & BADGES</span>
+        </div>
+        <div class="cert-layout">
+          <h2 class="display-heading reveal">Learning<br><span class="muted-heading">never stops.</span></h2>
+          <div class="cert-list reveal">
+            <div class="cert-item"><span class="cert-index">01</span><div><h3>Data Science with Python</h3><p>Simplilearn</p></div><span class="cert-arrow">↗</span></div>
+            <div class="cert-item"><span class="cert-index">02</span><div><h3>Python for Machine Learning</h3><p>Great Learning Academy · Dec 2023</p></div><span class="cert-arrow">↗</span></div>
+            <div class="cert-item"><span class="cert-index">03</span><div><h3>Introduction to PySpark for Beginners</h3><p>Simplilearn · Dec 2023</p></div><span class="cert-arrow">↗</span></div>
+            <div class="cert-item"><span class="cert-index">04</span><div><h3>Software Engineer Intern Role Certification</h3><p>HackerRank · Assessment passed</p></div><span class="cert-arrow">↗</span></div>
+            <div class="cert-item"><span class="cert-index">05</span><div><h3>Google Cloud Skills Boost</h3><p>Skill badges across App Engine, Cloud Speech API, Networking, Vertex AI Prompt Design, API Gateway, Cloud Storage, Dataplex, Google Workspace, Looker and Cloud Compute.</p></div><span class="cert-arrow">↗</span></div>
+            <div class="cert-item"><span class="cert-index">06</span><div><h3>Generative AI Literacy</h3><p>SkillQuest · Assessment passed</p></div><span class="cert-arrow">↗</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="page-width">
+        <div class="section-heading reveal">
+          <p class="section-kicker"><span>06</span> / HAVE SOMETHING IN MIND?</p>
+          <span class="section-aside">LET'S CONNECT</span>
+        </div>
+        <div class="contact-main reveal">
+          <p class="contact-pretitle"><span class="status-dot"></span> OPEN TO IDEAS, COLLABORATIONS & CONVERSATIONS</p>
+          <h2>Let's make<br><span class="contact-outline">something</span><br>interesting<span class="accent-dot">.</span></h2>
+          <a class="contact-email"
+   href="https://mail.google.com/mail/?view=cm&fs=1&to=vedantasaha@gmail.com"
+   target="_blank"
+   rel="noopener noreferrer">
+   vedantasaha@gmail.com <span>↗</span>
+</a>
+        </div>
+        <div class="contact-bottom">
+          <div class="contact-location"><span class="tiny-label">BASED IN</span><span>Kolkata, West Bengal, India</span></div>
+          <div class="social-links">
+            <a href="https://github.com/Vedanta-Saha" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            <a href="https://www.linkedin.com/in/vedanta-saha/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vedantasaha@gmail.com" target="_blank" rel="noopener noreferrer">Email <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">VS<span>.</span></span></a>
+      <span>DESIGNED & BUILT BY VEDANTA SAHA</span>
+      <a href="#top" class="back-top">BACK TO TOP ↑</a>
+      <span class="footer-year">© <span id="currentYear"></span></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
