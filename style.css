@@ -97,6 +97,21 @@ button { font: inherit; }
 .text-link:hover { color: var(--accent); }
 .menu-toggle { display: none; }
 
+/* The hero stays dark even in light mode. */
+@media (width > 700px) {
+  html[data-theme="light"] .site-header:not(.scrolled) .header-actions :is(.theme-toggle, .button-outline) {
+    color: #e3e6dc;
+    border-color: #858b7e;
+  }
+  html[data-theme="light"] .site-header:not(.scrolled) .header-actions :is(.theme-toggle, .button-outline):hover {
+    color: #c5f36b;
+    border-color: currentColor;
+  }
+}
+html[data-theme="light"] .site-header:not(.scrolled) .main-nav:not(.open) a:is(:hover, .active) {
+  color: #e3e6dc;
+}
+
 /* Hero */
 .hero { position: relative; min-height: min(850px, 100svh); min-height: max(700px, 100svh); display: flex; align-items: center; overflow: hidden; isolation: isolate; background: #11140e; color: #f3f5eb; }
 .hero-media, .hero-shade, .hero-grid { position: absolute; inset: 0; pointer-events: none; }
@@ -281,11 +296,17 @@ button { font: inherit; }
   :root { --page: calc(100% - 42px); }
   html { scroll-padding-top: 76px; }
   .site-header, .site-header.scrolled { height: 66px; padding-inline: 21px; }
+  .site-header { --mobile-control-color: #c7cabe; }
+  html[data-theme="light"] .site-header.scrolled { --mobile-control-color: #50554d; }
   .brand { min-width: 0; }
   .brand-label { display: none; }
   .header-actions { min-width: 0; margin-left: auto; margin-right: 15px; }
-  .header-actions .button { display: none; }
-  .menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 37px; height: 37px; padding: 8px; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; }
+  .header-actions .button-small { min-height: 36px; padding-inline: 15px; }
+  .menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 37px; height: 37px; margin-inline-start: 12px; padding: 8px; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; }
+  .site-header :is(.menu-toggle, .theme-toggle, .button-outline) {
+    color: var(--mobile-control-color);
+    border-color: #858b7e;
+  }
   .menu-toggle span { display: block; height: 1px; width: 100%; background: currentColor; transition: transform .25s; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
