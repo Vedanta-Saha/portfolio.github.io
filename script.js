@@ -5,15 +5,15 @@
 
 /* ---------- HERO BACKGROUND CONFIGURATION ----------
    type: "image", "video", or "none"
-   Put your files inside assets/images/ or assets/videos/.
+   Put your files inside assets/images/ or assets/video/.
    Example:
    type: "video",
-   video: "assets/videos/hero-bg.mp4"
+   video: "assets/video/video.mp4"
 ----------------------------------------------------- */
 const HERO_BACKGROUND = {
-  type: "none",
+  type: "video",
   image: "assets/images/hero-bg.jpg",
-  video: "assets/videos/hero-bg.mp4",
+  video: "assets/video/video.mp4",
   mobileImage: "", // Optional: e.g. "assets/images/hero-mobile.jpg"
   overlayOpacity: 0.57,
   blur: 0,
